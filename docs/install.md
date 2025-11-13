@@ -13,7 +13,7 @@ dependencies {
 Step 1: Add it to your root build.gradle
 ```
 allprojects {
-    epositories {
+    repositories {
         maven { url 'https://jitpack.io' }
     }
 }
